@@ -30,6 +30,7 @@ I received my B.Eng. in Computer Science from [University of Science and Technol
 *\* Equal contribution*
 
 ### Conference
+* Yanting Wang, **Chenlong Yin**, Ying Chen, Jinyuan Jia. [FlashRT: Towards Computationally and Memory Efficient Red-Teaming for Prompt Injection and Knowledge Corruption](https://arxiv.org/abs/2604.28157v1), In *USENIX Security*, 2027.
 * **Chenlong Yin**, Runpeng Geng, Yanting Wang, Jinyuan Jia. [PISmith: Reinforcement Learning-based Red Teaming for Prompt Injection Defenses](https://arxiv.org/abs/2603.13026), In *COLM*, 2026.
 * **Chenlong Yin**, Zeyang Sha, Shiwen Cui, Changhua Meng, Zechao Li. [The Reasoning Trap: How Enhancing LLM Reasoning Amplifies Tool Hallucination](https://arxiv.org/abs/2510.22977), In *ACL **oral(Top 4%)***, 2026.
 * Runpeng Geng\*, **Chenlong Yin\***, Yanting Wang, Ying Chen, Jinyuan Jia. [PIArena: A Platform for Prompt Injection Evaluation](https://github.com/sleeepeer/PIArena), In *ACL*, 2026.
@@ -42,7 +43,6 @@ I received my B.Eng. in Computer Science from [University of Science and Technol
 ### Preprint
 * **Chenlong Yin**, Xiaolong Jin, Wei Zou, Yanting Wang, Jinyuan Jia. [Climbing the Hill: Prompt Injection Red-Teaming Against Frontier Models with Curriculum Reinforcement Learning](https://arxiv.org/abs/2609.33628), arxiv, 2026.
 * Yanting Wang, **Chenlong Yin**, Runpeng Geng, Jinyuan Jia. [Agent Against Agent: An Agentic System for Automatic Prompt Injection Red Teaming](https://arxiv.org/abs/2608.05108), arxiv, 2026.
-* Yanting Wang, **Chenlong Yin**, Ying Chen, Jinyuan Jia. [FlashRT: Towards Computationally and Memory Efficient Red-Teaming for Prompt Injection and Knowledge Corruption](https://arxiv.org/abs/2604.28157v1), arxiv, 2026.
 
 ## Academic Service
 
